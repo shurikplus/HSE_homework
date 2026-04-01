@@ -4,7 +4,7 @@
 Подготовка
 Установить пакеты git, docker, docker-compose.
 Склонировать репозиторий с домашним заданием
-git clone https://
+git clone https://github.com/shurikplus/HSE_homework
 
 Часть 1
 Проверика сборки и работы контейнера.
